@@ -3,6 +3,7 @@
         <h1>Estamos en el component de {{nombre}}</h1>
         <p>Cancion favorita: {{cancionfav}}</p>
         <p>Cantante favorito: {{cantantefav}}</p>
+        <p>Genero favorito: {{generofav}}</p>
     </div>
 </template>
 
@@ -13,7 +14,8 @@
             return{
                 nombre: "Musica",
                 cancionfav: "Buenas noches",
-                cantantefav: "Quevedo"
+                cantantefav: "Quevedo",
+                generofav: "Regueton"
             }
         }
     }
